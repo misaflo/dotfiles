@@ -7,7 +7,7 @@ end
 -- Highlight yanked region
 autocmd('TextYankPost', {
   callback = function()
-    vim.hl.on_yank({ higroup = 'Search', timeout = 700 })
+    vim.hl.hl_op({ higroup = 'Search', timeout = 700 })
   end,
   group = augroup('yank'),
 })

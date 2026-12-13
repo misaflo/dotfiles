@@ -20,10 +20,10 @@ opt.expandtab = true -- Use spaces instead of tab
 opt.list = true -- Show hidden characters
 opt.title = true -- Show the title of the window
 opt.grepprg = 'rg --vimgrep' -- Use default rg options
+opt.updatetime = 1000
 
 -- Spellcheck
 opt.spelllang = 'fr'
-opt.spellsuggest:prepend({ 5 })
 opt.dictionary = '/usr/share/dict/words' -- For completion of words (<C-x><C-k>)
 
 if opt.diff:get() then
